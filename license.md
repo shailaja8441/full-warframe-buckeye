@@ -190,6 +190,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Warframe · Updated 2026-12-17 · Shared under the MIT License*
+*Warframe · Updated 2026-12-18 · Shared under the MIT License*
 
-<!-- updated 2026-12-17 -->
+<!-- updated 2026-12-18 -->
